@@ -2,12 +2,12 @@
 
 [![签到状态](https://github.com/1871361231zc/189pan/actions/workflows/main.yml/badge.svg)](https://github.com/1871361231zc/189pan/actions/workflows/main.yml) [![项目主页](https://img.shields.io/badge/GitHub-项目主页-blue?logo=github)](https://github.com/1871361231zc/189pan)
 
-**最后更新:** 2026-11-30 18:14:14 CST
+**最后更新:** 2026-12-01 12:01:50 CST
 
 ## 快速导航
 
 - 🔄 [查看Action运行记录](https://github.com/1871361231zc/189pan/actions)
-- 📋 [查看最新运行](https://github.com/1871361231zc/189pan/actions/runs/46398052670)
+- 📋 [查看最新运行](https://github.com/1871361231zc/189pan/actions/runs/46572755582)
 - 🏠 [返回项目主页](https://github.com/1871361231zc/189pan)
 - ⚙️ [手动触发签到](https://github.com/1871361231zc/189pan/actions/workflows/main.yml)
 
@@ -16,7 +16,7 @@
 # 天翼云盘自动签到抽奖程序
 
 ## 执行概览
-- **启动时间**: 2026-11-30 18:14:14
+- **启动时间**: 2026-12-01 12:01:50
 - **账户数量**: 1 个
 
 ## 账户1
@@ -27,7 +27,7 @@
 
 ---
 ## 执行统计
-- **结束时间**: 2026-11-30 18:16:33
-- **运行时长**: 138.32 秒
+- **结束时间**: 2026-12-01 12:01:53
+- **运行时长**: 2.71 秒
 
 ✅ **所有账户处理完成！**
